@@ -1,5 +1,11 @@
 # Instancer
 
+[![pub package](https://img.shields.io/pub/v/instancer.svg)](https://pub.dev/packages/instancer)
+[![Donate](https://img.shields.io/badge/Donate-Support-green.svg)](https://buymeacoffee.com/uproid)
+[![issues-closed](https://img.shields.io/github/issues-closed/uproid/instancer?color=green)](https://github.com/uproid/instancer/issues?q=is%3Aissue+is%3Aclosed) 
+[![issues-open](https://img.shields.io/github/issues-raw/uproid/instancer)](https://github.com/uproid/instancer/issues) 
+[![Contributions](https://img.shields.io/github/contributors/uproid/instancer)](https://github.com/uproid/instancer/blob/main/CONTRIBUTING.md)
+
 A simple, lightweight factory registry for Dart that makes creating instances of registered types easy and flexible.
 
 Perfect for dependency injection, prototyping, configuration management, and testing!
@@ -394,9 +400,9 @@ void main() {
 
 ## Contributing
 
-Contributions are welcome! If you find a bug or have a feature request:
+Contributions are welcome! Please read our [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
-1. Check existing [issues](https://github.com/yourusername/instancer/issues)
+1. Check existing [issues](https://github.com/uproid/instancer/issues)
 2. Create a new issue or submit a pull request
 3. Follow the existing code style
 
@@ -406,11 +412,11 @@ MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Author
 
-Created with ❤️ by the Dart community
+Created with ❤️ by [Uproid](https://github.com/uproid)
 
 ---
 
-**Like this package?** Give it a ⭐ on [GitHub](https://github.com/yourusername/instancer)!
+**Like this package?** Give it a ⭐ on [GitHub](https://github.com/uproid/instancer)!
 
 
 
