@@ -19,6 +19,16 @@ class Instancer {
     _factories[T] = factory;
   }
 
+  /// Registers multiple factory functions at once.
+  ///
+  /// The [factories] map should have types as keys and factory functions as values.
+  /// Example:
+  /// ```dart
+  /// Instancer.registerAll({
+  ///   User: () => User(name: 'Guest'),
+  ///   Product: () => Product(title: 'Sample'),
+  /// });
+  /// ```
   static void registerAll(Map<Type, Function> factories) {
     _factories.addAll(factories);
   }
@@ -91,36 +101,4 @@ class User {
 
   @override
   String toString() => 'User: $name, age $age';
-}
-
-void main() {
-  // Register factories for your classes
-  Instancer.registerAll({
-    Book: () => Book(title: 'Default Book'),
-    User: () => User(name: 'Default User'),
-  });
-
-  // Create instances easily
-  final book1 = Instancer.create<Book>();
-  final book2 = Instancer.create<Book>();
-
-  print(book1); // Book: Default Book by Unknown
-  print(book2); // Book: Default Book by Unknown
-  print('Are they the same instance? ${identical(book1, book2)}'); // false
-
-  // Each call creates a fresh instance
-  final user = Instancer.create<User>();
-  print(user); // User: Guest User, age 0
-
-  // Check registration status
-  print('Book registered? ${Instancer.isRegistered<Book>()}'); // true
-  print('Total factories: ${Instancer.count}'); // 2
-
-  // Register with custom parameters using closures
-  Instancer.register<Book>(
-    () => Book(title: 'The Dart Programming Language', author: 'Dart Team'),
-  );
-
-  final book3 = Instancer.create<Book>();
-  print(book3); // Book: The Dart Programming Language by Dart Team
 }

@@ -1,14 +1,28 @@
 name: instancer
-description: A starting point for Dart libraries or applications.
+description: A simple factory-based instance creator for Dart.
 version: 1.0.0
 repository: https://github.com/uproid/instancer
+homepage: https://finchdart.com/
+issue_tracker: https://github.com/uproid/instancer/issues
+
+platforms:
+  web:
+  linux:
+  windows:
+  macos:
+  ios:
+  android: 
+funding:
+  - https://github.com/sponsors/
+
+topics:
+  - dart
+  - factory
+  - instance
+  - clone
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
-
-# Add regular dependencies here.
-# dependencies:
-  # path: ^1.9.0
 
 dev_dependencies:
   lints: ^6.0.0
